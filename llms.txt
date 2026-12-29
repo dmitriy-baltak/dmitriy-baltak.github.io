@@ -1,0 +1,23 @@
+# Dmytro Baltak
+
+> Senior software engineer at VEED in Amsterdam, working on product, LLMs and AI agents: ten product launches, including two MCP integrations that bring the product into AI assistants. 15+ years shipping web products with TypeScript, React, Next.js, Node.js and AWS; on my own I designed and run a multi-tenant multi-agent assistant system, in daily use.
+
+Personal site of Dmytro Baltak, senior software engineer at VEED in Amsterdam (Senior Software Engineer · Product, LLMs & AI Agents). Every page has a Markdown twin (the links below). Every claim on the site carries one of these labels in words: stated on my CV; private: no public source; struck: not claimed. The full list, with each source's own words, is in run.md and claims.json.
+
+## Pages
+
+- [Home](https://baltak.dev/index.md): who I am, what I’ve shipped, and every claim with its source
+- [About](https://baltak.dev/about.md): background, skills, languages and how this site was made
+- [CV](https://baltak.dev/cv.md): roles, dates, education and skills
+- [Work](https://baltak.dev/work.md): projects, public and private
+- [Multi-agent assistant system](https://baltak.dev/work/agent-system.md): case study
+- [Passkey vault for agents](https://baltak.dev/work/passkey-vault.md): case study
+- [How the claims were sorted](https://baltak.dev/run.md): claims, quotes, sources and what was struck
+- [Contact](https://baltak.dev/contact.md): LinkedIn, GitHub and the CV; no email
+
+## Optional
+
+- [claims.json](https://baltak.dev/claims.json): every claim as data, with its label, sources and quote
+- [llms-full.txt](https://baltak.dev/llms-full.txt): every Markdown page above in one file
+- [CV (PDF)](https://baltak.dev/dmytro-baltak-cv.pdf)
+- [LinkedIn](https://www.linkedin.com/in/dmytro-baltak/) · [GitHub](https://github.com/dmitriy-baltak)

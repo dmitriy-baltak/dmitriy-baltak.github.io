@@ -1,0 +1,313 @@
+# Dmytro Baltak
+
+> I build AI products across text, video, audio, and the agents that run them.
+
+Senior software engineer at VEED in Amsterdam, working on product, LLMs and AI agents: ten product launches, including two MCP integrations that bring the product into AI assistants. 15+ years shipping web products with TypeScript, React, Next.js, Node.js and AWS; on my own I designed and run a multi-tenant multi-agent assistant system, in daily use.
+
+- Now: Senior Software Engineer at VEED (generative-AI video), Amsterdam, since Sep 2025.
+- At VEED: ten product launches, most owned end to end, as technical lead on the larger ones; two MCP integrations that bring the product into AI assistants such as ChatGPT apps, both passed the platforms’ app reviews; video, image, audio and music generation models in customer-facing features; SEO pages that reached #1 on Google for core AI-video searches; open-source integrations for workflow-automation tools and AI agents (on my CV).
+- With agents: my own multi-agent assistant system since March 2026, multi-tenant and in daily use: 27 AI agent sessions behind 13 channels, 8,800+ reviewed changes since June 2026, 69 spec projects (private repository).
+- How I run coding agents at work (private repository): Every decision carries a label. An agent’s default is an open question, never a ruling. One seed per project, one brief per ticket. Done means every bound spec is green. Agents get the facts right and the packaging wrong.
+- Before: Lead Software Engineer at Mediahuis, May 2016 – Sep 2025: the telegraaf.nl web application (~40M monthly visits) and the migration of the group’s video platform for 30+ news brands to AWS serverless; 15+ years of web.
+- Contact: [LinkedIn](https://www.linkedin.com/in/dmytro-baltak/) · [GitHub](https://github.com/dmitriy-baltak) · [CV (PDF)](https://baltak.dev/dmytro-baltak-cv.pdf)
+
+## Pages
+
+- [About](https://baltak.dev/about.md) · [CV](https://baltak.dev/cv.md) · [Work](https://baltak.dev/work.md) · [Contact](https://baltak.dev/contact.md) · [How the claims were sorted](https://baltak.dev/run.md)
+
+
+---
+Sources for every claim: https://baltak.dev/run.md · https://baltak.dev/claims.json
+Canonical: https://baltak.dev/ · Updated: 2026-12-13
+
+
+# About Dmytro Baltak
+
+I’m a senior software engineer at VEED in Amsterdam, working on product, LLMs and AI agents. There I’ve shipped ten product launches, owning most of them end to end and leading the larger ones technically, among them two MCP integrations that bring the product into AI assistants such as ChatGPT apps, and features built on video, image, audio and music generation models. On my own, since March 2026, I’ve designed and run a multi-agent assistant system that I use every day: 27 AI agent sessions behind 13 channels, multi-tenant, spec-first and eval-driven, with reviewer agents on every change. It lives in a private repository, so its numbers have no public source. It researched and built this site under my direction. What interests me most is what keeps agents dependable over months: memory they actually use, specs they have to keep green, and a record of why each change was made. Before VEED I spent more than nine years at Mediahuis as lead software engineer: I led development of the telegraaf.nl web application (~40M monthly visits) and led the migration of the group’s video platform for 30+ news brands to AWS serverless. 15+ years across front end, back end and cloud, mentoring developers throughout.
+
+- Knows about: LLM agents, Multi-agent systems, Model Context Protocol, Evals, Prompt engineering, Context engineering, Generative AI, AI coding agents, Agent skills, Spec-driven development, TypeScript, JavaScript, React, Next.js, Node.js, GraphQL, AWS Lambda, Serverless architecture, Technical SEO, Web performance, Mentoring
+- Languages: English (fluent), Russian (fluent), Dutch (basic)
+- Elsewhere: [LinkedIn](https://www.linkedin.com/in/dmytro-baltak/) · [GitHub](https://github.com/dmitriy-baltak)
+
+This site was researched and built by my own multi-agent assistant system, under my direction, with every change reviewed before it landed.
+
+---
+Sources for every claim: https://baltak.dev/run.md · https://baltak.dev/claims.json
+Canonical: https://baltak.dev/about/ · Updated: 2026-12-13
+
+
+# Dmytro Baltak: CV
+
+Senior Software Engineer · Product, LLMs & AI Agents · Netherlands (Amsterdam area)
+
+Dutch national · no visa sponsorship needed
+
+Senior software engineer (full-stack, product-minded) with 15+ years of shipping web products, now building LLM agents end to end: the agent’s tools, prompts, guardrails and evals, the product UI around it, and the cloud it runs on. At VEED (generative-AI video) I shipped ten product launches, including two MCP integrations that bring the product into AI assistants, and features built on video, image and audio generation models. On my own I designed and run a multi-tenant multi-agent assistant with evals and prompt-injection defences, in daily use. Before that, at Mediahuis, I led development of telegraaf.nl (~40M monthly visits) and led the migration of the group’s video platform for 30+ news brands to AWS serverless. I use AI coding agents every day and build the guardrails around them: context, specs, tests and reviewer agents.
+
+## Experience
+
+### Senior Software Engineer, VEED
+
+Amsterdam (hybrid) · Sep 2025 – present
+
+generative-AI video platform
+
+- Shipped ten product launches, owning most end to end, from scope and UX decisions to release, as technical lead on the larger ones. I split the work, built across frontend and backend on a multi-model generation platform, and shipped with product analytics and cost tracking.
+- MCP and AI-assistant integrations: built and led two MCP integrations that bring the product into AI assistants such as ChatGPT apps; both passed the platforms’ app reviews, and the first reached thousands of monthly users.
+- Generative AI: integrated video, image, audio and music generation models into customer-facing features: each model’s capabilities and settings, long-running generation workflows, and the UX around them.
+- Growth, SEO and web performance: built and co-led SEO landing pages with free AI tools and the micro-app rollout, from CMS content modelling to launch; these pages reached #1 on Google for core AI-video searches while the site’s weekly new visitors grew ~45% in about two months. I improved page speed and Core Web Vitals, made the site readable by AI search and agents, and made a CMS major-version migration about 8× faster with an upstream open-source fix.
+- Won the company hackathon (Jul 2026) with an agentic video editor.
+- Author and maintainer of open-source integrations that connect the product to workflow-automation tools and AI agents. Built my own AI coding-agent workflow (skills, specs, parallel reviewer agents) that takes a ticket from brief to reviewed pull request.
+
+Stack: TypeScript, Node.js, MCP, generative AI models, AI coding agents, technical SEO
+
+### Lead Software Engineer, Mediahuis
+
+Amsterdam / Antwerp · May 2016 – Sep 2025
+
+publisher of De Telegraaf, one of the largest Dutch news sites
+
+- Led development, maintenance and web performance of the new telegraaf.nl web application (React, Next.js, GraphQL), ~40M monthly visits.
+- Led and completed the migration of the group’s video platform (live streaming and player configuration for 30+ news brands in five countries) from Python/Django to AWS serverless in TypeScript/Node.js (Lambda, SQS, DynamoDB, Cognito; Terraform, CDK), improving scalability and cutting running costs.
+- Led and mentored the full-stack team, onboarded junior and medior engineers, and turned stakeholder needs into clear requirements.
+
+Stack: React, Next.js, GraphQL, TypeScript, Node.js, AWS serverless, Terraform, CDK
+
+### Senior Frontend Developer, DEGIRO
+
+Amsterdam · Jul 2015 – May 2016
+
+online brokerage platform
+
+- Modernised a legacy online-broker front end (Angular, ES6, Webpack) and built its unit and end-to-end test suites.
+
+Stack: Angular, ES6, Webpack, Karma, Mocha, Protractor
+
+### Full Stack / Frontend Developer and Mentor, software outsourcing companies
+
+Ukraine · Jan 2010 – Jul 2015
+
+web applications for international clients
+
+- Front-end and full-stack roles for international clients, from jQuery and Backbone.js to Angular.
+- Mentored developers at GoIT, a Ukrainian IT school.
+
+## Projects
+
+### Personal multi-agent assistant system (own design, in daily use)
+
+personal · private repository · since Mar 2026 · private: no public source
+
+- 27 AI agent sessions behind 13 channels: Telegram, WhatsApp, voice satellites, a wearable pendant, Home Assistant. Multi-tenant: each person gets their own private agents and data. It handles calendar, mail, finance, research and home control.
+- Agent swarm: a dispatcher, workers, reviewers that never share the author’s context, a stronger-model check and a landing lane. 8,800+ reviewed changes have landed since Jun 2026.
+- Spec-first and eval-driven: event storming leads to executable Given-When-Then specs (69 spec projects, 1,500+ test files). Retrieval quality is measured daily (recall@5), and memory extraction is evaluated against hand-marked sets.
+- Security by design: untrusted web pages and mail are read only by isolated reader agents (prompt-injection defence), and a passkey vault means agents never hold passwords.
+
+Stack: multi-agent orchestration, evals, Given-When-Then specs, prompt-injection defence, git
+
+## Skills
+
+- AI & agents: LLM agents and tool calling, multi-agent orchestration, evals (golden sets, LLM-as-judge, tool-call accuracy), MCP servers, prompt and context engineering, structured outputs, guardrails and prompt-injection defence, hybrid retrieval, generative video, image and audio models, Anthropic and OpenAI APIs, AI coding agents and agent skills
+- Product engineering: TypeScript, JavaScript, React, Next.js, Node.js, GraphQL (Apollo, Relay), Python, Django, Strapi, design systems, Storybook, technical SEO and Core Web Vitals, Amplitude, Sentry
+- Cloud & quality: AWS serverless (Lambda, DynamoDB, SQS, Cognito, SAM, CDK), Terraform, Docker, Temporal, GitLab CI/CD, Jest, end-to-end testing, BDD / Gherkin
+
+## Languages
+
+- English (fluent)
+- Russian (fluent)
+- Dutch (basic)
+
+## Education
+
+- Computer Science programme, Computer Academy “Step”, Odesa, 2007–2011
+- Bachelor of Marketing, VMURoL “Ukraine”, Odesa, 2007–2011
+
+PDF: [dmytro-baltak-cv.pdf](https://baltak.dev/dmytro-baltak-cv.pdf)
+
+---
+Sources for every claim: https://baltak.dev/run.md · https://baltak.dev/claims.json
+Canonical: https://baltak.dev/cv/ · Updated: 2026-12-13
+
+
+# Work
+
+## Multi-agent assistant system
+
+Personal · since March 2026 · private: no public source
+
+My own multi-agent assistant system, multi-tenant and in daily use: 27 AI agent sessions behind 13 channels, an agent swarm that has landed 8,800+ reviewed changes since June 2026, specs and evals throughout.
+
+Case study: [Multi-agent assistant system](https://baltak.dev/work/agent-system.md)
+
+## Passkey vault for agents
+
+Personal · since October 2026 · private: no public source
+
+My agents use my accounts but never hold my passwords: a locked vault signs in for them, and only after my passkey on my phone approves it.
+
+Case study: [Passkey vault for agents](https://baltak.dev/work/passkey-vault.md)
+
+## Research agents
+
+Personal · 2026 · private: no public source
+
+Agents that fan out searches in parallel, extract claims and fact-check each one against its source, writing the results to a git-native knowledge base.
+
+## Generative-AI video products
+
+VEED · Sep 2025 – present
+
+Ten product launches, most owned end to end from scope and UX decisions to release, as technical lead on the larger ones: video, image, audio and music generation models in customer-facing features, with long-running generation workflows and the UX around them.
+
+## MCP integrations for AI assistants
+
+VEED · Sep 2025 – present
+
+Two MCP integrations that bring the product into AI assistants such as ChatGPT apps; both passed the platforms’ app reviews, and the first reached thousands of monthly users. I also author and maintain open-source integrations that connect the product to workflow-automation tools and AI agents.
+
+## SEO, web performance and AI-readable pages
+
+VEED · Sep 2025 – present
+
+SEO landing pages with free AI tools and the micro-app rollout, which I built and co-led from CMS content modelling to launch, reached #1 on Google for core AI-video searches while the site’s weekly new visitors grew ~45% in about two months. I also improved Core Web Vitals, made the site readable by AI search and agents, and made a CMS major-version migration about 8× faster with an upstream open-source fix.
+
+## telegraaf.nl web app
+
+Mediahuis · May 2016 – Sep 2025
+
+Led development, maintenance and web performance of the new telegraaf.nl web application, ~40M monthly visits.
+
+- [telegraaf.nl](https://www.telegraaf.nl/)
+
+## Video platform to AWS serverless
+
+Mediahuis · May 2016 – Sep 2025
+
+Led and completed the migration of the group’s video platform (live streaming and player configuration for 30+ news brands in five countries) from Python/Django to AWS serverless in TypeScript/Node.js, improving scalability and cutting running costs.
+
+## Mentoring
+
+GoIT, Ukraine · Mediahuis · 2010–2025
+
+Mentored developers at GoIT in Ukraine, then led and mentored the full-stack team at Mediahuis and onboarded junior and medior engineers.
+
+---
+Sources for every claim: https://baltak.dev/run.md · https://baltak.dev/claims.json
+Canonical: https://baltak.dev/work/ · Updated: 2026-12-13
+
+
+# Multi-agent assistant system
+
+Personal · since March 2026 · my role: designer and builder · private: no public source
+
+Agents forget, drift and break things when nobody watches. So I run them like a good team: everything in git, a spec before code, and reviewers that never share the author’s context. 8,800+ reviewed changes have landed since June 2026.
+
+## What I did
+
+- Built it from files and agents: every fact, rule and lesson is a Markdown file in git, and AI agents read and write it, each with the skills its job needs. (private: no public source)
+- 27 AI agent sessions behind 13 channels: Telegram, WhatsApp, voice satellites, a wearable pendant and Home Assistant. It handles calendar, mail, finance, research and home control. (private: no public source)
+- Multi-tenant: each person gets their own private agents and data. (private: no public source)
+- An agent swarm lands every change: a dispatcher, workers, reviewers that never share the author’s context, a stronger-model check and a landing lane, and each change leaves a record of why. 8,800+ reviewed changes since June 2026. (private: no public source)
+- Spec-first: event storming leads to executable Given-When-Then specs that the agents’ code has to keep green (69 spec projects, 1,500+ test files). (private: no public source)
+- Eval-driven: retrieval quality is measured daily (recall@5) and memory extraction is evaluated against hand-marked sets; in an agent-run check of a month of chat (Oct 2026), 89/94 things I told it landed in its notes: 45/45 explicit “remember this” asks, 44/49 facts mentioned in passing. (private: no public source)
+- Security by design: untrusted web pages and mail are read only by isolated reader agents (prompt-injection defence), and a passkey vault means agents never hold passwords. (private: no public source)
+- It runs my research agents, which fan out searches and fact-check every claim against its source, and my on-device speech pipeline. (private: no public source)
+
+## Result
+
+It handles calendar, mail, finance, research and home control every day, and every change to it goes through the same review. (private: no public source)
+
+## Links
+
+None: private repository.
+
+Stack: multi-agent orchestration, agent skills, evals, Given-When-Then specs, git, Telegram, voice
+
+---
+Sources for every claim: https://baltak.dev/run.md · https://baltak.dev/claims.json
+Canonical: https://baltak.dev/work/agent-system/ · Updated: 2026-12-13
+
+
+# Passkey vault for agents
+
+Personal · since October 2026 · my role: designer and builder · private: no public source
+
+My agents need my accounts to do real work, but any program on the Mac could read the passwords and keys they used. So no agent holds a secret: a vault in a locked account of its own keeps them, and signs in for an agent only after my passkey approves it. Now my agents sign in to the sites I approve, for as long as I choose, and the password never leaves the vault.
+
+## What I did
+
+- Moved the logins and my agent system’s own keys into one service that runs in a macOS account of its own, so the operating system, not a rule I wrote, keeps every agent session away from them.
+- An agent asks for a login by name. My phone opens a page the vault builds from its own records, never from the agent’s words; I choose how long the login may be used and approve with Face ID.
+- The vault signs in with a browser of its own and hands over only the signed-in session. When the time is up, it logs the site out.
+- For a site it holds no password for, I sign in myself, in a live view of that browser on my phone.
+- The system’s own keys moved in too: the vault’s SSH agent signs without handing out the key, and an endpoint inside the vault adds the API key to each call.
+- Put the approval page on a domain of my own, after measuring that an agent session could take over a tailnet name and its certificate.
+- Each stage was reviewed adversarially before it landed, and the security code is mutation-tested: a deliberately broken copy has to fail the tests.
+
+## Result
+
+Since the end of October my agents have signed in to sites as me, each time after my approval on my phone, and no agent session has held the password.
+
+## Links
+
+None: private repository.
+
+Stack: passkeys (WebAuthn), macOS service accounts, Chrome for Testing, SSH agent, mutation testing
+
+---
+Sources for every claim: https://baltak.dev/run.md · https://baltak.dev/claims.json
+Canonical: https://baltak.dev/work/passkey-vault/ · Updated: 2026-12-13
+
+
+# How the claims on this site were sorted
+
+An illustration drawn from the claims file, not a captured log. Every work claim quotes the CV on this site word for word (the build fails if a quote is not on the CV); work with no public source is labelled private. The CV is my own page: it confirms what I state in public, not more.
+
+## Claims and their sources
+
+18 claims, each with its source or label; 2 more struck.
+
+- **stated on my CV**: Senior Software Engineer at VEED (generative-AI video), Amsterdam. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “Senior Software Engineer · VEED · Amsterdam (hybrid) · Sep 2025 – present”
+- **stated on my CV**: 15+ years of shipping web products, across front end, back end and cloud. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “Senior software engineer (full-stack, product-minded) with 15+ years of shipping web products”
+- **private: no public source**: my own multi-agent assistant system, multi-tenant and in daily use, which I build with every day. Why: it runs in a private repository.
+- **private: no public source**: my multi-agent assistant system: 27 AI agent sessions behind 13 channels; 8,800+ reviewed changes landed by its agent swarm since June 2026; 69 spec projects and 1,500+ test files; retrieval quality (recall@5) measured daily; in an agent-run check of a month of chat (Oct 2026), 89/94 things I told it landed in its notes: 45/45 explicit “remember this” asks, 44/49 facts mentioned in passing. Why: numbers come from a private repository.
+- **private: no public source**: an on-device speech pipeline. Why: no public source.
+- **private: no public source**: how I run coding agents at work: a labelled decision log, a seed per project and a brief per ticket, every bound spec green as the definition of done, and editing what agents write. Why: from a private repository of agent instructions.
+- **private: no public source**: research agents that fact-check claims against sources. Why: no public source.
+- **stated on my CV**: ten product launches at VEED, most owned end to end, as technical lead on the larger ones. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “Shipped ten product launches, owning most end to end, from scope and UX decisions to release, as technical lead on the larger ones.”
+- **stated on my CV**: two MCP integrations that bring the product into AI assistants such as ChatGPT apps; both passed the platforms’ app reviews, and the first reached thousands of monthly users. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “built and led two MCP integrations that bring the product into AI assistants such as ChatGPT apps; both passed the platforms’ app reviews, and the first reached thousands of monthly users.”
+- **stated on my CV**: video, image, audio and music generation models in customer-facing features. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “integrated video, image, audio and music generation models into customer-facing features”
+- **stated on my CV**: SEO landing pages and a micro-app rollout that reached #1 on Google for core AI-video searches while weekly new visitors grew ~45% in about two months. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “these pages reached #1 on Google for core AI-video searches while the site’s weekly new visitors grew ~45% in about two months.”
+- **stated on my CV**: won the company hackathon (Jul 2026) with an agentic video editor. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “Won the company hackathon (Jul 2026) with an agentic video editor.”
+- **stated on my CV**: author and maintainer of open-source integrations that connect the product to workflow-automation tools and AI agents. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “Author and maintainer of open-source integrations that connect the product to workflow-automation tools and AI agents.”
+- **stated on my CV**: my own AI coding-agent workflow (skills, specs, parallel reviewer agents), from brief to reviewed pull request. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “Built my own AI coding-agent workflow (skills, specs, parallel reviewer agents) that takes a ticket from brief to reviewed pull request.”
+- **stated on my CV**: Lead Software Engineer at Mediahuis, the telegraaf.nl web application (~40M monthly visits), May 2016 – Sep 2025. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “Led development, maintenance and web performance of the new telegraaf.nl web application (React, Next.js, GraphQL), ~40M monthly visits.”
+- **stated on my CV**: led and completed the migration of the group’s video platform for 30+ news brands to AWS serverless. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “Led and completed the migration of the group’s video platform (live streaming and player configuration for 30+ news brands in five countries) from Python/Django to AWS serverless”
+- **stated on my CV**: Senior Frontend Developer at DEGIRO, Jul 2015 – May 2016. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “Senior Frontend Developer · DEGIRO · Amsterdam · Jul 2015 – May 2016”
+- **stated on my CV**: full-stack / front-end developer and mentor in Ukraine, Jan 2010 – Jul 2015. Sources: [baltak.dev/cv](https://baltak.dev/cv/). Quote (baltak.dev/cv, read 2026-12-13): “Full Stack / Frontend Developer and Mentor · Ukraine · Jan 2010 – Jul 2015 · Mentored developers at GoIT, a Ukrainian IT school.”
+
+### Struck
+
+- **struck: not claimed**: Withdrawn wording, not claimed: “Lead Full Stack Developer at Mediahuis, May 2016 – present”. Why: out of date: the old CV file predates the move to VEED in Sep 2025.
+- **struck: not claimed**: Withdrawn wording, not claimed: “Moved telegraaf.nl to AWS serverless”. Why: the serverless migration was the group’s video platform; telegraaf.nl itself was not moved.
+
+## Sources
+
+- [baltak.dev/cv](https://baltak.dev/cv/): CV: 15+ years, every role and date, the work at VEED and Mediahuis
+
+---
+Sources for every claim: https://baltak.dev/run.md · https://baltak.dev/claims.json
+Canonical: https://baltak.dev/run/ · Updated: 2026-12-13
+
+
+# Contact Dmytro Baltak
+
+- [LinkedIn](https://www.linkedin.com/in/dmytro-baltak/): the best way to reach me
+- [GitHub](https://github.com/dmitriy-baltak)
+- [CV (PDF)](https://baltak.dev/dmytro-baltak-cv.pdf)
+
+Dutch national · no visa sponsorship needed · Netherlands (Amsterdam area). No email address is listed on this site.
+
+---
+Sources for every claim: https://baltak.dev/run.md · https://baltak.dev/claims.json
+Canonical: https://baltak.dev/contact/ · Updated: 2026-12-13

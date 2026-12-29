@@ -1,0 +1,278 @@
+{
+  "person": "Dmytro Baltak",
+  "url": "https://baltak.dev/",
+  "read": "2026-12-13",
+  "labels": {
+    "backed": "backed by a public page others run",
+    "own": "stated on my CV",
+    "private": "private: no public source",
+    "self-reported": "self-reported: public work, but no public page names me",
+    "struck": "struck: not claimed"
+  },
+  "claims": [
+    {
+      "id": "role",
+      "text": "Senior Software Engineer at VEED (generative-AI video), Amsterdam",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "Senior Software Engineer · VEED · Amsterdam (hybrid) · Sep 2025 – present"
+      }
+    },
+    {
+      "id": "years",
+      "text": "15+ years of shipping web products, across front end, back end and cloud",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "Senior software engineer (full-stack, product-minded) with 15+ years of shipping web products"
+      }
+    },
+    {
+      "id": "system",
+      "text": "my own multi-agent assistant system, multi-tenant and in daily use, which I build with every day",
+      "claimed": true,
+      "label": "private",
+      "sources": [],
+      "reason": "it runs in a private repository"
+    },
+    {
+      "id": "system-counts",
+      "text": "my multi-agent assistant system: 27 AI agent sessions behind 13 channels; 8,800+ reviewed changes landed by its agent swarm since June 2026; 69 spec projects and 1,500+ test files; retrieval quality (recall@5) measured daily; in an agent-run check of a month of chat (Oct 2026), 89/94 things I told it landed in its notes: 45/45 explicit “remember this” asks, 44/49 facts mentioned in passing",
+      "claimed": true,
+      "label": "private",
+      "sources": [],
+      "reason": "numbers come from a private repository"
+    },
+    {
+      "id": "speech",
+      "text": "an on-device speech pipeline",
+      "claimed": true,
+      "label": "private",
+      "sources": [],
+      "reason": "no public source"
+    },
+    {
+      "id": "practice",
+      "text": "how I run coding agents at work: a labelled decision log, a seed per project and a brief per ticket, every bound spec green as the definition of done, and editing what agents write",
+      "claimed": true,
+      "label": "private",
+      "sources": [],
+      "reason": "from a private repository of agent instructions"
+    },
+    {
+      "id": "research",
+      "text": "research agents that fact-check claims against sources",
+      "claimed": true,
+      "label": "private",
+      "sources": [],
+      "reason": "no public source"
+    },
+    {
+      "id": "launches",
+      "text": "ten product launches at VEED, most owned end to end, as technical lead on the larger ones",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "Shipped ten product launches, owning most end to end, from scope and UX decisions to release, as technical lead on the larger ones."
+      }
+    },
+    {
+      "id": "mcp",
+      "text": "two MCP integrations that bring the product into AI assistants such as ChatGPT apps; both passed the platforms’ app reviews, and the first reached thousands of monthly users",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "built and led two MCP integrations that bring the product into AI assistants such as ChatGPT apps; both passed the platforms’ app reviews, and the first reached thousands of monthly users."
+      }
+    },
+    {
+      "id": "genai",
+      "text": "video, image, audio and music generation models in customer-facing features",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "integrated video, image, audio and music generation models into customer-facing features"
+      }
+    },
+    {
+      "id": "seo",
+      "text": "SEO landing pages and a micro-app rollout that reached #1 on Google for core AI-video searches while weekly new visitors grew ~45% in about two months",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "these pages reached #1 on Google for core AI-video searches while the site’s weekly new visitors grew ~45% in about two months."
+      }
+    },
+    {
+      "id": "hackathon",
+      "text": "won the company hackathon (Jul 2026) with an agentic video editor",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "Won the company hackathon (Jul 2026) with an agentic video editor."
+      }
+    },
+    {
+      "id": "integrations",
+      "text": "author and maintainer of open-source integrations that connect the product to workflow-automation tools and AI agents",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "Author and maintainer of open-source integrations that connect the product to workflow-automation tools and AI agents."
+      }
+    },
+    {
+      "id": "agent-workflow",
+      "text": "my own AI coding-agent workflow (skills, specs, parallel reviewer agents), from brief to reviewed pull request",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "Built my own AI coding-agent workflow (skills, specs, parallel reviewer agents) that takes a ticket from brief to reviewed pull request."
+      }
+    },
+    {
+      "id": "mediahuis",
+      "text": "Lead Software Engineer at Mediahuis, the telegraaf.nl web application (~40M monthly visits), May 2016 – Sep 2025",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "Led development, maintenance and web performance of the new telegraaf.nl web application (React, Next.js, GraphQL), ~40M monthly visits."
+      }
+    },
+    {
+      "id": "video-platform",
+      "text": "led and completed the migration of the group’s video platform for 30+ news brands to AWS serverless",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "Led and completed the migration of the group’s video platform (live streaming and player configuration for 30+ news brands in five countries) from Python/Django to AWS serverless"
+      }
+    },
+    {
+      "id": "degiro",
+      "text": "Senior Frontend Developer at DEGIRO, Jul 2015 – May 2016",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "Senior Frontend Developer · DEGIRO · Amsterdam · Jul 2015 – May 2016"
+      }
+    },
+    {
+      "id": "ukraine",
+      "text": "full-stack / front-end developer and mentor in Ukraine, Jan 2010 – Jul 2015",
+      "claimed": true,
+      "label": "own",
+      "sources": [
+        {
+          "label": "baltak.dev/cv",
+          "url": "https://baltak.dev/cv/"
+        }
+      ],
+      "quote": {
+        "from": "baltak.dev/cv",
+        "text": "Full Stack / Frontend Developer and Mentor · Ukraine · Jan 2010 – Jul 2015 · Mentored developers at GoIT, a Ukrainian IT school."
+      }
+    },
+    {
+      "id": "old-cv",
+      "text": "Withdrawn, not claimed: Lead Full Stack Developer at Mediahuis, May 2016 – present",
+      "claimed": false,
+      "label": "struck",
+      "sources": [],
+      "reason": "out of date: the old CV file predates the move to VEED in Sep 2025"
+    },
+    {
+      "id": "telegraaf-serverless",
+      "text": "Withdrawn, not claimed: Moved telegraaf.nl to AWS serverless",
+      "claimed": false,
+      "label": "struck",
+      "sources": [],
+      "reason": "the serverless migration was the group’s video platform; telegraaf.nl itself was not moved"
+    }
+  ]
+}
